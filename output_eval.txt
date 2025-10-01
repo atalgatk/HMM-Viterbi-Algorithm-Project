@@ -1,0 +1,81 @@
+Evaluation Results:
+Input size: 100
+Average Accuracy: 0.78
+Average MCC: 0.324
+
+Input size: 200
+Average Accuracy: 0.739
+Average MCC: 0.15300000000000005
+
+Input size: 300
+Average Accuracy: 0.733
+Average MCC: 0.316
+
+Input size: 400
+Average Accuracy: 0.734
+Average MCC: 0.376
+
+Input size: 500
+Average Accuracy: 0.7420000000000001
+Average MCC: 0.394
+
+Input size: 600
+Average Accuracy: 0.7270000000000001
+Average MCC: 0.353
+
+Input size: 700
+Average Accuracy: 0.7390000000000001
+Average MCC: 0.35
+
+Input size: 800
+Average Accuracy: 0.731
+Average MCC: 0.3690000000000001
+
+Input size: 900
+Average Accuracy: 0.729
+Average MCC: 0.33499999999999996
+
+Input size: 1000
+Average Accuracy: 0.736
+Average MCC: 0.36100000000000004
+
+Input size: 1100
+Average Accuracy: 0.733
+Average MCC: 0.36
+
+Input size: 1200
+Average Accuracy: 0.716
+Average MCC: 0.343
+
+Input size: 1300
+Average Accuracy: 0.74
+Average MCC: 0.357
+
+Input size: 1400
+Average Accuracy: 0.733
+Average MCC: 0.33999999999999997
+
+Input size: 1500
+Average Accuracy: 0.7379999999999999
+Average MCC: 0.358
+
+Input size: 1600
+Average Accuracy: 0.733
+Average MCC: 0.354
+
+Input size: 1700
+Average Accuracy: 0.742
+Average MCC: 0.35100000000000003
+
+Input size: 1800
+Average Accuracy: 0.7379999999999999
+Average MCC: 0.36100000000000004
+
+Input size: 1900
+Average Accuracy: 0.7390000000000001
+Average MCC: 0.358
+
+Input size: 2000
+Average Accuracy: 0.7230000000000001
+Average MCC: 0.36
+
